@@ -63,4 +63,6 @@ function createCard(data, index) {
 </div>
   `;
 
+  card.addEventListener('click', () => card.classList.toggle('show-answer'));
+
 }
