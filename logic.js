@@ -143,6 +143,10 @@ addCardBtn.addEventListener('click', () => {
     questionEl.value = '';
     answerEl.value = '';
 
+
+    addContainer.classList.remove('show');
+
+    
     cardsData.push(newCard);
     setCardsData(cardsData);
   }
